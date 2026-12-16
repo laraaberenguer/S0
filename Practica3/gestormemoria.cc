@@ -230,7 +230,7 @@ void iniciar_grafica(int opcion) {
     grafica << "<p>Gris: memoria libre</p>";
 }
 
-// Representacion grafica de la memoria
+
 void representar_memoria(int tiempo) {
     int p;
     double ancho;
